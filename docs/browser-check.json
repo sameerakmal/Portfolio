@@ -1,0 +1,125 @@
+{
+  "measurements": [
+    {
+      "width": 375,
+      "scroll": 375,
+      "headings": 1,
+      "sections": 9,
+      "images": [
+        {
+          "src": "/projects/roomiematch.png",
+          "loaded": true
+        },
+        {
+          "src": "/projects/darukaa-earth.png",
+          "loaded": true
+        },
+        {
+          "src": "/projects/interviewiq.png",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "headings": 1,
+      "sections": 9,
+      "images": [
+        {
+          "src": "/projects/roomiematch.png",
+          "loaded": true
+        },
+        {
+          "src": "/projects/darukaa-earth.png",
+          "loaded": true
+        },
+        {
+          "src": "/projects/interviewiq.png",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "headings": 1,
+      "sections": 9,
+      "images": [
+        {
+          "src": "/projects/roomiematch.png",
+          "loaded": true
+        },
+        {
+          "src": "/projects/darukaa-earth.png",
+          "loaded": true
+        },
+        {
+          "src": "/projects/interviewiq.png",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "headings": 1,
+      "sections": 9,
+      "images": [
+        {
+          "src": "/projects/roomiematch.png",
+          "loaded": true
+        },
+        {
+          "src": "/projects/darukaa-earth.png",
+          "loaded": true
+        },
+        {
+          "src": "/projects/interviewiq.png",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "headings": 1,
+      "sections": 9,
+      "images": [
+        {
+          "src": "/projects/roomiematch.png",
+          "loaded": true
+        },
+        {
+          "src": "/projects/darukaa-earth.png",
+          "loaded": true
+        },
+        {
+          "src": "/projects/interviewiq.png",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "headings": 1,
+      "sections": 9,
+      "images": [
+        {
+          "src": "/projects/roomiematch.png",
+          "loaded": true
+        },
+        {
+          "src": "/projects/darukaa-earth.png",
+          "loaded": true
+        },
+        {
+          "src": "/projects/interviewiq.png",
+          "loaded": true
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

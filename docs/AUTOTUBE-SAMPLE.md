@@ -1,0 +1,5 @@
+# Clean AutoTube illustration sample
+
+Preview only, generated with the built-in image generation tool. Not applied to the portfolio.
+
+Prompt: A clean premium manga editorial illustration for AutoTube AI, an evidence-backed educational short-video production system. Landscape 16:10. One elegant vintage desktop monitor centered slightly right, three-quarter perspective, displaying a simple vertical video frame with a crescent moon against a black sky; a discreet filmstrip curves behind its base and a single neatly stacked research notebook rests beside it. Minimal mature Japanese manga ink illustration, precise confident thin-to-medium black linework with a few bold contour strokes. Flat pure white background, at least 45 percent negative space, tiny restrained screentone shadows only beneath objects. Refined, calm, architectural composition, polished professional technology portfolio visual. Strict black and white. No people, robots, faces, cute mascots, speed lines, starbursts, decorative floating icons, dense halftone patterns, clutter, text, logos, borders or workflow arrows. A tasteful single editorial panel.

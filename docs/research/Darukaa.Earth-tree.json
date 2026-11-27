@@ -1,0 +1,1060 @@
+{
+  "sha": "d2448a69963ef61af3fd8f79f1a4852edb019cdd",
+  "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/d2448a69963ef61af3fd8f79f1a4852edb019cdd",
+  "tree": [
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8f9201bf412921a3326d84ae86b69452579fbdf2",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/8f9201bf412921a3326d84ae86b69452579fbdf2"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f5e0d4f5488ff735a6d6b39b985b87029b879d7b",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/f5e0d4f5488ff735a6d6b39b985b87029b879d7b"
+    },
+    {
+      "path": ".github/workflows/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96fb5344604ec836fa47b088bda931801e3bc65d",
+      "size": 41,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/96fb5344604ec836fa47b088bda931801e3bc65d"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8f463c0ca224bd5b39d7ffcad6190eb42ca2d29",
+      "size": 2562,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/a8f463c0ca224bd5b39d7ffcad6190eb42ca2d29"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "086ffc66319a5a335b97a5035525f69121b429cc",
+      "size": 393,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/086ffc66319a5a335b97a5035525f69121b429cc"
+    },
+    {
+      "path": ".husky",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2c4533f7206521cf107428f7cbf348863d0f3bc9",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/2c4533f7206521cf107428f7cbf348863d0f3bc9"
+    },
+    {
+      "path": ".husky/pre-commit",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3c72aa9912e097bc08b8876f1e38e556b455e8d",
+      "size": 239,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/a3c72aa9912e097bc08b8876f1e38e556b455e8d"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "829921093a7e86c9b097281318b383e163a50aef",
+      "size": 15867,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/829921093a7e86c9b097281318b383e163a50aef"
+    },
+    {
+      "path": "backend",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "14422dc5d36962dba2e3a5ebf338fa38a2c9bde8",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/14422dc5d36962dba2e3a5ebf338fa38a2c9bde8"
+    },
+    {
+      "path": "backend/.env.example",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48cec2f30fbc5b0c1c307dd31e47ba55fa079d0d",
+      "size": 689,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/48cec2f30fbc5b0c1c307dd31e47ba55fa079d0d"
+    },
+    {
+      "path": "backend/.python-version",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56bb66057d203263dd844452d716067976ccbefa",
+      "size": 7,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/56bb66057d203263dd844452d716067976ccbefa"
+    },
+    {
+      "path": "backend/app",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ce712f192c5d55b4fcbb9a87abfa1470fa757257",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/ce712f192c5d55b4fcbb9a87abfa1470fa757257"
+    },
+    {
+      "path": "backend/app/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e13cc8f3772f60ac123d439452080144a37a040",
+      "size": 44,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/9e13cc8f3772f60ac123d439452080144a37a040"
+    },
+    {
+      "path": "backend/app/api",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "da1b3993fb5e954294cda25973537090f56c0b85",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/da1b3993fb5e954294cda25973537090f56c0b85"
+    },
+    {
+      "path": "backend/app/api/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34564c2d2fc88fdc327780bf599b94058c2091f3",
+      "size": 24,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/34564c2d2fc88fdc327780bf599b94058c2091f3"
+    },
+    {
+      "path": "backend/app/api/analytics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a8c0f5d6c7c82f654356a106d9697b07b174f76",
+      "size": 1785,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/6a8c0f5d6c7c82f654356a106d9697b07b174f76"
+    },
+    {
+      "path": "backend/app/api/auth.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc74f711a57020cdb4866f26fd5adb860c06eb8d",
+      "size": 2744,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/bc74f711a57020cdb4866f26fd5adb860c06eb8d"
+    },
+    {
+      "path": "backend/app/api/deps.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81235f71a7c6289ddd89e2953777d8f32a5d66aa",
+      "size": 1278,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/81235f71a7c6289ddd89e2953777d8f32a5d66aa"
+    },
+    {
+      "path": "backend/app/api/health.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46d635428cf501c0464c263e249b7ad775a62b81",
+      "size": 1105,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/46d635428cf501c0464c263e249b7ad775a62b81"
+    },
+    {
+      "path": "backend/app/api/projects.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0081209bcf3b80969dbc4a32c01fd3ccdd539d98",
+      "size": 2852,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/0081209bcf3b80969dbc4a32c01fd3ccdd539d98"
+    },
+    {
+      "path": "backend/app/api/sites.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "599a7418ce6e5931761b5758c0af9bc2a6896d52",
+      "size": 3871,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/599a7418ce6e5931761b5758c0af9bc2a6896d52"
+    },
+    {
+      "path": "backend/app/core",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7890bf405ea4c7434db604c19c383305b6d81637",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/7890bf405ea4c7434db604c19c383305b6d81637"
+    },
+    {
+      "path": "backend/app/core/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1f2d91ecb7afab8f0f8385c2ad2c0b44509290d",
+      "size": 34,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/e1f2d91ecb7afab8f0f8385c2ad2c0b44509290d"
+    },
+    {
+      "path": "backend/app/core/config.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "272fa1c973bfe0d4df90a00df8d04f45a78cec36",
+      "size": 2008,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/272fa1c973bfe0d4df90a00df8d04f45a78cec36"
+    },
+    {
+      "path": "backend/app/core/security.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e97aff61d94fa7e993e4603693d45f0c435f5a80",
+      "size": 1584,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/e97aff61d94fa7e993e4603693d45f0c435f5a80"
+    },
+    {
+      "path": "backend/app/database",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0a78939b0ce75ef82ae449dc4cfe5f85807705ff",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/0a78939b0ce75ef82ae449dc4cfe5f85807705ff"
+    },
+    {
+      "path": "backend/app/database/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59b07408583f5fadae2248897fbffa71d1a12f39",
+      "size": 43,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/59b07408583f5fadae2248897fbffa71d1a12f39"
+    },
+    {
+      "path": "backend/app/database/init_db.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48138f7339ada0c3a16a21551794e3e3e2aceddb",
+      "size": 965,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/48138f7339ada0c3a16a21551794e3e3e2aceddb"
+    },
+    {
+      "path": "backend/app/database/session.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1fae6f8032fe12da6651390f7b80636464f36277",
+      "size": 3343,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/1fae6f8032fe12da6651390f7b80636464f36277"
+    },
+    {
+      "path": "backend/app/main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "875d13df8a6e76c4a8c84fc5b48ae6c643f96f24",
+      "size": 1490,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/875d13df8a6e76c4a8c84fc5b48ae6c643f96f24"
+    },
+    {
+      "path": "backend/app/models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f5238877d1c9de93f81a9fe3face5995f4b3c7dd",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/f5238877d1c9de93f81a9fe3face5995f4b3c7dd"
+    },
+    {
+      "path": "backend/app/models/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9a199a25dcfd690c509c752b2b3cb88a5d963e7",
+      "size": 208,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/c9a199a25dcfd690c509c752b2b3cb88a5d963e7"
+    },
+    {
+      "path": "backend/app/models/analytics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8c7a00c2956159ae9a23fa5be063049f23deac7",
+      "size": 792,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/a8c7a00c2956159ae9a23fa5be063049f23deac7"
+    },
+    {
+      "path": "backend/app/models/guid.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9cb45067ab7ecb5569cf6329ebdf3e5f5e86765",
+      "size": 1067,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/e9cb45067ab7ecb5569cf6329ebdf3e5f5e86765"
+    },
+    {
+      "path": "backend/app/models/project.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf9773c522dfaadc03ad584bcda33d48875ac88c",
+      "size": 1282,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/cf9773c522dfaadc03ad584bcda33d48875ac88c"
+    },
+    {
+      "path": "backend/app/models/site.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "986b7400b13bb8ba75fc9d613bb6844a755845b9",
+      "size": 1334,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/986b7400b13bb8ba75fc9d613bb6844a755845b9"
+    },
+    {
+      "path": "backend/app/models/user.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2589e0c1e4a132dcd180b2d8cac297f4478f1e93",
+      "size": 768,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/2589e0c1e4a132dcd180b2d8cac297f4478f1e93"
+    },
+    {
+      "path": "backend/app/schemas",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e91c4a04c398ee9ef931da0227178d54b0149c29",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/e91c4a04c398ee9ef931da0227178d54b0149c29"
+    },
+    {
+      "path": "backend/app/schemas/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6baeada5e3d1934b6f3b29a8f008cad33d551131",
+      "size": 616,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/6baeada5e3d1934b6f3b29a8f008cad33d551131"
+    },
+    {
+      "path": "backend/app/schemas/analytics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "988ddaf80f6ef32da51c7737ac76e943e911dc5d",
+      "size": 627,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/988ddaf80f6ef32da51c7737ac76e943e911dc5d"
+    },
+    {
+      "path": "backend/app/schemas/project.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d37298c1e1e4f09f06f03b92babddf73eaf921e",
+      "size": 901,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/0d37298c1e1e4f09f06f03b92babddf73eaf921e"
+    },
+    {
+      "path": "backend/app/schemas/site.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cbaa1d95a9d70df979d3fac64c4856d6073f76b8",
+      "size": 1215,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/cbaa1d95a9d70df979d3fac64c4856d6073f76b8"
+    },
+    {
+      "path": "backend/app/schemas/token.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5b20280c4bfea7b710ddb008823d9e844903702",
+      "size": 234,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/c5b20280c4bfea7b710ddb008823d9e844903702"
+    },
+    {
+      "path": "backend/app/schemas/user.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b7458f107554a334f1ffd9181d28931a6e22d13",
+      "size": 437,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/3b7458f107554a334f1ffd9181d28931a6e22d13"
+    },
+    {
+      "path": "backend/app/services",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "470a375f3deb153b4bab80fef0376c17625e0aeb",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/470a375f3deb153b4bab80fef0376c17625e0aeb"
+    },
+    {
+      "path": "backend/app/services/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e290eb0bf04b23793d7f894dc72198867c0e80b9",
+      "size": 34,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/e290eb0bf04b23793d7f894dc72198867c0e80b9"
+    },
+    {
+      "path": "backend/app/services/analytics_service.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b5d40bb45858e16c9df8d2c07f5d9fc053d11d1",
+      "size": 946,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/6b5d40bb45858e16c9df8d2c07f5d9fc053d11d1"
+    },
+    {
+      "path": "backend/app/services/auth_service.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc702ebd9008d8cca69eeef7075edcb24a571174",
+      "size": 1021,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/dc702ebd9008d8cca69eeef7075edcb24a571174"
+    },
+    {
+      "path": "backend/app/services/project_service.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63a97f9fdf3542c9b4c2f3c0295b75b2e59c9090",
+      "size": 1599,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/63a97f9fdf3542c9b4c2f3c0295b75b2e59c9090"
+    },
+    {
+      "path": "backend/app/services/site_service.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0beab8c544fb3c13be02ad3ab4d199ab44c7acf",
+      "size": 3699,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/e0beab8c544fb3c13be02ad3ab4d199ab44c7acf"
+    },
+    {
+      "path": "backend/requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2001f77c4f5737362fca0f1b73140565f0ead2e4",
+      "size": 309,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/2001f77c4f5737362fca0f1b73140565f0ead2e4"
+    },
+    {
+      "path": "backend/tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9ae9bee1e437cb787ec02103dfcd30ac7c21d0c3",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/9ae9bee1e437cb787ec02103dfcd30ac7c21d0c3"
+    },
+    {
+      "path": "backend/tests/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4839a6b14c11e64143d1d200c2d4733595ffc6c",
+      "size": 16,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/d4839a6b14c11e64143d1d200c2d4733595ffc6c"
+    },
+    {
+      "path": "backend/tests/test_analytics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a673824c28d33184783b23a445724cfce7446a08",
+      "size": 2832,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/a673824c28d33184783b23a445724cfce7446a08"
+    },
+    {
+      "path": "backend/tests/test_auth.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40f83d401aac002d1c9881c57dd119bed8529595",
+      "size": 2755,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/40f83d401aac002d1c9881c57dd119bed8529595"
+    },
+    {
+      "path": "backend/tests/test_database_safety.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42ae32f119ba1931ac0147a3fd832e7262c69e22",
+      "size": 1916,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/42ae32f119ba1931ac0147a3fd832e7262c69e22"
+    },
+    {
+      "path": "backend/tests/test_health.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4f2149e614f79588221266b7e8d7d7050a56009",
+      "size": 522,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/b4f2149e614f79588221266b7e8d7d7050a56009"
+    },
+    {
+      "path": "backend/tests/test_models.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa4809f2c7d3c8b5834c0760eed39c9cd2eeaa77",
+      "size": 4260,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/aa4809f2c7d3c8b5834c0760eed39c9cd2eeaa77"
+    },
+    {
+      "path": "backend/tests/test_projects.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cba086606f18f2204a7cd9038c4e4988c607d432",
+      "size": 3338,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/cba086606f18f2204a7cd9038c4e4988c607d432"
+    },
+    {
+      "path": "backend/tests/test_sites.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "898bdf7a482489e859deb96361576d9341a6cca4",
+      "size": 3976,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/898bdf7a482489e859deb96361576d9341a6cca4"
+    },
+    {
+      "path": "docker-compose.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cde920209bed37c80d92e6371869a56bb32bf0e",
+      "size": 588,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/9cde920209bed37c80d92e6371869a56bb32bf0e"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "586ca0bfd1602e9c012166ba2381800cc09c33e7",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/586ca0bfd1602e9c012166ba2381800cc09c33e7"
+    },
+    {
+      "path": "docs/Darukaa___FullStack_Hackathon_(1)_revised_613627.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cf4bb6166afc952687bee5d7a7b07a58b052068",
+      "size": 107749,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/9cf4bb6166afc952687bee5d7a7b07a58b052068"
+    },
+    {
+      "path": "frontend",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1c051daa0c0d549354e7da18abed40e3772ef1ea",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/1c051daa0c0d549354e7da18abed40e3772ef1ea"
+    },
+    {
+      "path": "frontend/.env.example",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8274cc177d6d702605df60b5fd435f037ad4fc84",
+      "size": 95,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/8274cc177d6d702605df60b5fd435f037ad4fc84"
+    },
+    {
+      "path": "frontend/.eslintrc.cjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8a64278623c97be4a969ef161475432112d894c",
+      "size": 449,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/d8a64278623c97be4a969ef161475432112d894c"
+    },
+    {
+      "path": "frontend/.prettierrc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "785de2930704c63e8347d5e51787bca8a3b70a68",
+      "size": 106,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/785de2930704c63e8347d5e51787bca8a3b70a68"
+    },
+    {
+      "path": "frontend/components.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22e4f06fd2a3d9bd9d0a53627fdbef8787340e94",
+      "size": 370,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/22e4f06fd2a3d9bd9d0a53627fdbef8787340e94"
+    },
+    {
+      "path": "frontend/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c21bcafc312d6e923fb15a716784e37d7c310bf",
+      "size": 1041,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/9c21bcafc312d6e923fb15a716784e37d7c310bf"
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1526e5ad1a6f69c0b38a25e8ec4202ecb0f610d1",
+      "size": 194329,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/1526e5ad1a6f69c0b38a25e8ec4202ecb0f610d1"
+    },
+    {
+      "path": "frontend/package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "403f11c628915a9a9915410a1072512986ec0c59",
+      "size": 1863,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/403f11c628915a9a9915410a1072512986ec0c59"
+    },
+    {
+      "path": "frontend/postcss.config.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2aa7205d4b402a1bdfbe07110c61df920b370066",
+      "size": 81,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/2aa7205d4b402a1bdfbe07110c61df920b370066"
+    },
+    {
+      "path": "frontend/public",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b8819b33372933e3fc7f68c21de4ef5088d72611",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/b8819b33372933e3fc7f68c21de4ef5088d72611"
+    },
+    {
+      "path": "frontend/public/favicon.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4a0789f8e30221cd47b0a9227c0271fa2551a15",
+      "size": 764,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/d4a0789f8e30221cd47b0a9227c0271fa2551a15"
+    },
+    {
+      "path": "frontend/src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "650cf0418258e39d054f8ab0d1c95ec19d88d958",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/650cf0418258e39d054f8ab0d1c95ec19d88d958"
+    },
+    {
+      "path": "frontend/src/App.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca79012ee117cb13678b7f325428bbacdb8c53d1",
+      "size": 1313,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/ca79012ee117cb13678b7f325428bbacdb8c53d1"
+    },
+    {
+      "path": "frontend/src/api",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a14ca38980f9646924e773ef3d967a625e20e754",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/a14ca38980f9646924e773ef3d967a625e20e754"
+    },
+    {
+      "path": "frontend/src/api/analytics.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01eda44c6a6667e1c2bcbd5afa035f7541ddc92d",
+      "size": 593,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/01eda44c6a6667e1c2bcbd5afa035f7541ddc92d"
+    },
+    {
+      "path": "frontend/src/api/auth.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5d1a8853f5ca6335f5199b6a7208cfd595c18a5",
+      "size": 707,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/b5d1a8853f5ca6335f5199b6a7208cfd595c18a5"
+    },
+    {
+      "path": "frontend/src/api/client.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "429c3a68da6d46658d78f02a2098b59826000e4b",
+      "size": 1228,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/429c3a68da6d46658d78f02a2098b59826000e4b"
+    },
+    {
+      "path": "frontend/src/api/projects.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59396f0b23a743abf4b16bb537728bd743aed18f",
+      "size": 976,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/59396f0b23a743abf4b16bb537728bd743aed18f"
+    },
+    {
+      "path": "frontend/src/api/sites.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e820799382031bc8a77e1da05e7b834aae5a168",
+      "size": 963,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/0e820799382031bc8a77e1da05e7b834aae5a168"
+    },
+    {
+      "path": "frontend/src/components",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4e06bcd342efa240790b8634dc12acdd63b0c7f3",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/4e06bcd342efa240790b8634dc12acdd63b0c7f3"
+    },
+    {
+      "path": "frontend/src/components/CommandPalette.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2176ced155cb6a75257a6df3be32ccb39f6d7e65",
+      "size": 6162,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/2176ced155cb6a75257a6df3be32ccb39f6d7e65"
+    },
+    {
+      "path": "frontend/src/components/Layout",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "209f673582d0805e6761f814f93021649fa4d8ed",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/209f673582d0805e6761f814f93021649fa4d8ed"
+    },
+    {
+      "path": "frontend/src/components/Layout/Navbar.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f97a364328999b7fc54a25fe88e3565689c02e8",
+      "size": 4998,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/5f97a364328999b7fc54a25fe88e3565689c02e8"
+    },
+    {
+      "path": "frontend/src/components/Layout/ProtectedRoute.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d830d4268fd131bed2095966240e9d2ac14f2e78",
+      "size": 741,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/d830d4268fd131bed2095966240e9d2ac14f2e78"
+    },
+    {
+      "path": "frontend/src/components/Layout/PublicRoute.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80c333ee8c17b9f850a6da7e6191c5a7595b4a9e",
+      "size": 735,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/80c333ee8c17b9f850a6da7e6191c5a7595b4a9e"
+    },
+    {
+      "path": "frontend/src/components/Map",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c3108b018697cce769c5f8bf2f4d4192e053c1f7",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/c3108b018697cce769c5f8bf2f4d4192e053c1f7"
+    },
+    {
+      "path": "frontend/src/components/Map/ProjectMap.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d95f9a791bf4242daa274d3957f4362117d1a19",
+      "size": 10325,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/0d95f9a791bf4242daa274d3957f4362117d1a19"
+    },
+    {
+      "path": "frontend/src/components/Projects",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4dd46d9c7cf7d114edf0a632026b165172ed147c",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/4dd46d9c7cf7d114edf0a632026b165172ed147c"
+    },
+    {
+      "path": "frontend/src/components/Projects/CreateProjectModal.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8306d01039d5fdbc2021f8590b44e9fd7fb00878",
+      "size": 6091,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/8306d01039d5fdbc2021f8590b44e9fd7fb00878"
+    },
+    {
+      "path": "frontend/src/components/Projects/ProjectCard.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15fb3594ae8e3b319bd56753cfd70e0923899fe2",
+      "size": 3903,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/15fb3594ae8e3b319bd56753cfd70e0923899fe2"
+    },
+    {
+      "path": "frontend/src/components/Sites",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "53da54f4c5f3f3342ea37f97027018a9048f9101",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/53da54f4c5f3f3342ea37f97027018a9048f9101"
+    },
+    {
+      "path": "frontend/src/components/Sites/CreateSiteModal.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48711e53befd0f889e923f1ce6dcdcc79a73faa8",
+      "size": 5678,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/48711e53befd0f889e923f1ce6dcdcc79a73faa8"
+    },
+    {
+      "path": "frontend/src/components/Sites/SiteAnalyticsModal.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d35206ed5da78951fbdba5ab735e6d06c637318d",
+      "size": 14591,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/d35206ed5da78951fbdba5ab735e6d06c637318d"
+    },
+    {
+      "path": "frontend/src/components/Sites/SiteInspectionSheet.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8fae40b3192fb0c37249df0b6b57c4f44a723836",
+      "size": 17468,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/8fae40b3192fb0c37249df0b6b57c4f44a723836"
+    },
+    {
+      "path": "frontend/src/components/ui",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "86e85d8f8bbd7fe785c7dd561605594825d11ad3",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/86e85d8f8bbd7fe785c7dd561605594825d11ad3"
+    },
+    {
+      "path": "frontend/src/components/ui/badge.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7622e7aef77613d78b840f0b1ad2d6f52301a5c8",
+      "size": 1948,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/7622e7aef77613d78b840f0b1ad2d6f52301a5c8"
+    },
+    {
+      "path": "frontend/src/components/ui/button.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6e9e3ec0136af138c2047d1e913d14fdcb2e3c6",
+      "size": 2408,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/d6e9e3ec0136af138c2047d1e913d14fdcb2e3c6"
+    },
+    {
+      "path": "frontend/src/components/ui/card.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc24b6519e7ac620d8146960ccaf5c8e0d1d96cf",
+      "size": 1889,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/bc24b6519e7ac620d8146960ccaf5c8e0d1d96cf"
+    },
+    {
+      "path": "frontend/src/components/ui/dialog.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "413d3709423cf102b6ac739fdc63978503f3d436",
+      "size": 3827,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/413d3709423cf102b6ac739fdc63978503f3d436"
+    },
+    {
+      "path": "frontend/src/components/ui/dropdown-menu.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "10c7fecfb3a44a4e277b11d680305731d29f80ad",
+      "size": 7322,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/10c7fecfb3a44a4e277b11d680305731d29f80ad"
+    },
+    {
+      "path": "frontend/src/components/ui/empty-state.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7084c14269bf697d264a3c388e120bd5fc200aec",
+      "size": 1170,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/7084c14269bf697d264a3c388e120bd5fc200aec"
+    },
+    {
+      "path": "frontend/src/components/ui/input.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c344711b9a1d5e6c145b0d0e47d0b7ac76336e9",
+      "size": 796,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/0c344711b9a1d5e6c145b0d0e47d0b7ac76336e9"
+    },
+    {
+      "path": "frontend/src/components/ui/select.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb978dc140d4e94a5dd0870f0af0ed686683aab9",
+      "size": 5607,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/fb978dc140d4e94a5dd0870f0af0ed686683aab9"
+    },
+    {
+      "path": "frontend/src/components/ui/separator.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7264a069a9455a1183f5da791c15eeeedabc970a",
+      "size": 721,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/7264a069a9455a1183f5da791c15eeeedabc970a"
+    },
+    {
+      "path": "frontend/src/components/ui/sheet.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9f3c47b6414c0546f2421a1e19965f259a96c83",
+      "size": 4278,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/f9f3c47b6414c0546f2421a1e19965f259a96c83"
+    },
+    {
+      "path": "frontend/src/components/ui/skeleton.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c980d76e0e474225c803b1f24337dfc9f598d68",
+      "size": 273,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/7c980d76e0e474225c803b1f24337dfc9f598d68"
+    },
+    {
+      "path": "frontend/src/components/ui/tabs.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fccf0bfd59a1d15f916563aa53cc5873cbe4517c",
+      "size": 1892,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/fccf0bfd59a1d15f916563aa53cc5873cbe4517c"
+    },
+    {
+      "path": "frontend/src/components/ui/textarea.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b2419fc0bd8d576e0add02d7583a828b67d74a9",
+      "size": 739,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/3b2419fc0bd8d576e0add02d7583a828b67d74a9"
+    },
+    {
+      "path": "frontend/src/components/ui/tooltip.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d937dbb72dd8a790cd0cb17d557ff7bb74413bd3",
+      "size": 1153,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/d937dbb72dd8a790cd0cb17d557ff7bb74413bd3"
+    },
+    {
+      "path": "frontend/src/context",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cb6d8e32bfc54c6b15fb3d3eb08dec4be381fde2",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/cb6d8e32bfc54c6b15fb3d3eb08dec4be381fde2"
+    },
+    {
+      "path": "frontend/src/context/AuthContext.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a633668a4ac5c7b5d61f39640012b2e41544cef",
+      "size": 2396,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/2a633668a4ac5c7b5d61f39640012b2e41544cef"
+    },
+    {
+      "path": "frontend/src/index.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "233fa59f8d2be9afafa0c57bca8ea9719643577b",
+      "size": 1571,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/233fa59f8d2be9afafa0c57bca8ea9719643577b"
+    },
+    {
+      "path": "frontend/src/lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "142a4d883024d9fbcd37854287b4f7fd04828eb1",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/142a4d883024d9fbcd37854287b4f7fd04828eb1"
+    },
+    {
+      "path": "frontend/src/lib/utils.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ad0df4269e6fd3b864ca5c7d8b68e47c3b010c2",
+      "size": 169,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/9ad0df4269e6fd3b864ca5c7d8b68e47c3b010c2"
+    },
+    {
+      "path": "frontend/src/main.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93db3799c0cf1b3f36f3283d16683bc3ac64428e",
+      "size": 240,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/93db3799c0cf1b3f36f3283d16683bc3ac64428e"
+    },
+    {
+      "path": "frontend/src/pages",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1fb825dbec202bf8f3aa855a9b547aae4e31e8b3",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/1fb825dbec202bf8f3aa855a9b547aae4e31e8b3"
+    },
+    {
+      "path": "frontend/src/pages/DashboardPage.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1001b7f9b1122fde6821fbc2dbe823d2be8015e",
+      "size": 11320,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/d1001b7f9b1122fde6821fbc2dbe823d2be8015e"
+    },
+    {
+      "path": "frontend/src/pages/LoginPage.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa1614f3e76a228f91a06629a5c94abdfba563fa",
+      "size": 5354,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/aa1614f3e76a228f91a06629a5c94abdfba563fa"
+    },
+    {
+      "path": "frontend/src/pages/ProjectDetailsPage.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7a980c19f69c74282aead09498439d1b2b1114b",
+      "size": 16344,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/a7a980c19f69c74282aead09498439d1b2b1114b"
+    },
+    {
+      "path": "frontend/src/pages/RegisterPage.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c048253c718aafc3ed913ea703ff010f89da7f21",
+      "size": 6413,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/c048253c718aafc3ed913ea703ff010f89da7f21"
+    },
+    {
+      "path": "frontend/src/types",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "39127e3e08f4a9cc4a69dbe39f5e00c896b2465e",
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/trees/39127e3e08f4a9cc4a69dbe39f5e00c896b2465e"
+    },
+    {
+      "path": "frontend/src/types/analytics.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa9ec22fa484c0eb76be88db508981a75109d291",
+      "size": 262,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/fa9ec22fa484c0eb76be88db508981a75109d291"
+    },
+    {
+      "path": "frontend/src/types/auth.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c4c0db75ec91f538083bf1becf8a0177a8b60cd",
+      "size": 288,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/5c4c0db75ec91f538083bf1becf8a0177a8b60cd"
+    },
+    {
+      "path": "frontend/src/types/project.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf5e22d77b1068f5033de71c085d1fa048b098cd",
+      "size": 468,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/bf5e22d77b1068f5033de71c085d1fa048b098cd"
+    },
+    {
+      "path": "frontend/src/types/site.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac69594b495103ca6fb41ca3acbe49c467e9b067",
+      "size": 536,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/ac69594b495103ca6fb41ca3acbe49c467e9b067"
+    },
+    {
+      "path": "frontend/src/vite-env.d.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11f02fe2a0061d6e6e1f271b21da95423b448b32",
+      "size": 38,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/11f02fe2a0061d6e6e1f271b21da95423b448b32"
+    },
+    {
+      "path": "frontend/tailwind.config.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b15c9f06d2351a2044d1fb0a4ba2bc046f1a959",
+      "size": 2915,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/6b15c9f06d2351a2044d1fb0a4ba2bc046f1a959"
+    },
+    {
+      "path": "frontend/tsconfig.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a673ca709af71be0f579ed66fbb1291642c1bde5",
+      "size": 696,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/a673ca709af71be0f579ed66fbb1291642c1bde5"
+    },
+    {
+      "path": "frontend/tsconfig.node.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42872c59f5b01c9155864572bc2fbd5833a7406c",
+      "size": 213,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/42872c59f5b01c9155864572bc2fbd5833a7406c"
+    },
+    {
+      "path": "frontend/vercel.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1323cdac34c6ae8f7e1f8a2f3adc299eae7bdcea",
+      "size": 96,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/1323cdac34c6ae8f7e1f8a2f3adc299eae7bdcea"
+    },
+    {
+      "path": "frontend/vite.config.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a74d8361e25dc57b1bd9909c30459e9a54a299ae",
+      "size": 323,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/a74d8361e25dc57b1bd9909c30459e9a54a299ae"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f90423517df08cd23ffaa39f7fc60dcf6da085bb",
+      "size": 543,
+      "url": "https://api.github.com/repos/sameerakmal/Darukaa.Earth/git/blobs/f90423517df08cd23ffaa39f7fc60dcf6da085bb"
+    }
+  ],
+  "truncated": false
+}

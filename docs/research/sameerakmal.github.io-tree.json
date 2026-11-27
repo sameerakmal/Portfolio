@@ -1,0 +1,55 @@
+{
+  "sha": "1339a39d87174ea51b866cf7a8c87b2d578b7eff",
+  "url": "https://api.github.com/repos/sameerakmal/sameerakmal.github.io/git/trees/1339a39d87174ea51b866cf7a8c87b2d578b7eff",
+  "tree": [
+    {
+      "path": ".nojekyll",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/sameerakmal/sameerakmal.github.io/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "googlec5e71933163e3e32.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fefc5d0f4ead621cf4c2224d9c1063e528815b64",
+      "size": 53,
+      "url": "https://api.github.com/repos/sameerakmal/sameerakmal.github.io/git/blobs/fefc5d0f4ead621cf4c2224d9c1063e528815b64"
+    },
+    {
+      "path": "index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e56fdd6a8174a2234263c3feb3b5fe053c3567e0",
+      "size": 1779,
+      "url": "https://api.github.com/repos/sameerakmal/sameerakmal.github.io/git/blobs/e56fdd6a8174a2234263c3feb3b5fe053c3567e0"
+    },
+    {
+      "path": "privacy.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87e47a747ac855a886e06f36ea58286bd2a178b7",
+      "size": 4538,
+      "url": "https://api.github.com/repos/sameerakmal/sameerakmal.github.io/git/blobs/87e47a747ac855a886e06f36ea58286bd2a178b7"
+    },
+    {
+      "path": "styles.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c350caaac57c2d8b63f907ed210b843aa1a89170",
+      "size": 1232,
+      "url": "https://api.github.com/repos/sameerakmal/sameerakmal.github.io/git/blobs/c350caaac57c2d8b63f907ed210b843aa1a89170"
+    },
+    {
+      "path": "terms.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "255310f85ca6565d5796608b84c8c7173a7124d5",
+      "size": 2351,
+      "url": "https://api.github.com/repos/sameerakmal/sameerakmal.github.io/git/blobs/255310f85ca6565d5796608b84c8c7173a7124d5"
+    }
+  ],
+  "truncated": false
+}

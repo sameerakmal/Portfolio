@@ -1,0 +1,443 @@
+{
+  "sha": "52c42a161168a55b7a59c26789f97ff222610eab",
+  "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/trees/52c42a161168a55b7a59c26789f97ff222610eab",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84acb0f9bbd6533f78cc25954ae7fb0ab7a33538",
+      "size": 361,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/84acb0f9bbd6533f78cc25954ae7fb0ab7a33538"
+    },
+    {
+      "path": "ai",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7fd57bbef2bb962c32b1d9c0aac1ffc9256f4e75",
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/trees/7fd57bbef2bb962c32b1d9c0aac1ffc9256f4e75"
+    },
+    {
+      "path": "ai/openrouter_client.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "415896d3509146ee2ab1a6cb85aee1173baa96a2",
+      "size": 10635,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/415896d3509146ee2ab1a6cb85aee1173baa96a2"
+    },
+    {
+      "path": "client",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "91b54e808367a5b6e71131655846da427382eb08",
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/trees/91b54e808367a5b6e71131655846da427382eb08"
+    },
+    {
+      "path": "client/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a547bf36d8d11a4f89c59c144f24795749086dd1",
+      "size": 253,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/a547bf36d8d11a4f89c59c144f24795749086dd1"
+    },
+    {
+      "path": "client/.oxlintrc.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1255078235d0ce4e80ac34866d5ce2af89aa6220",
+      "size": 231,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/1255078235d0ce4e80ac34866d5ce2af89aa6220"
+    },
+    {
+      "path": "client/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d937833bd5b8c9cfc5978ab9f0fcfd68d4d8b42c",
+      "size": 1009,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/d937833bd5b8c9cfc5978ab9f0fcfd68d4d8b42c"
+    },
+    {
+      "path": "client/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd10580b165a0dfcc7bbe4c7c7d298d633b649c8",
+      "size": 618,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/fd10580b165a0dfcc7bbe4c7c7d298d633b649c8"
+    },
+    {
+      "path": "client/package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a1c86a8e12aec2846ccab17c5cfa333f946efc2",
+      "size": 94573,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/4a1c86a8e12aec2846ccab17c5cfa333f946efc2"
+    },
+    {
+      "path": "client/package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f82b80a6465fba5cb6e36ce0c3a0bf2601cb9437",
+      "size": 667,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/f82b80a6465fba5cb6e36ce0c3a0bf2601cb9437"
+    },
+    {
+      "path": "client/postcss.config.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e7af2b7f1a6f391da1631d93968a9d487ba977d",
+      "size": 80,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/2e7af2b7f1a6f391da1631d93968a9d487ba977d"
+    },
+    {
+      "path": "client/public",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8bbb5ee6c07004e372ddd3fd49ee75964c2c9e75",
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/trees/8bbb5ee6c07004e372ddd3fd49ee75964c2c9e75"
+    },
+    {
+      "path": "client/public/favicon.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6893eb13237060adc0c968a690149a49faa2d7d3",
+      "size": 9522,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/6893eb13237060adc0c968a690149a49faa2d7d3"
+    },
+    {
+      "path": "client/public/icons.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9522193d9f796a9748e9ad8c952a5df73c87db9",
+      "size": 5031,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/e9522193d9f796a9748e9ad8c952a5df73c87db9"
+    },
+    {
+      "path": "client/src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "69f52393be32e672bd3c6c01cc1dc58121353f78",
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/trees/69f52393be32e672bd3c6c01cc1dc58121353f78"
+    },
+    {
+      "path": "client/src/App.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f90339d8f765fa2c69d9a341959a8ddb9fff5720",
+      "size": 2891,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/f90339d8f765fa2c69d9a341959a8ddb9fff5720"
+    },
+    {
+      "path": "client/src/App.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74070f2889016bc4f1d1735ffe7d7b18ea5f2c77",
+      "size": 1389,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/74070f2889016bc4f1d1735ffe7d7b18ea5f2c77"
+    },
+    {
+      "path": "client/src/assets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cff299901617c708226dccca2b0bf0ab0378c5fa",
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/trees/cff299901617c708226dccca2b0bf0ab0378c5fa"
+    },
+    {
+      "path": "client/src/assets/hero.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02251f4b956c55af2d76fd0788124d7eee2b45eb",
+      "size": 13057,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/02251f4b956c55af2d76fd0788124d7eee2b45eb"
+    },
+    {
+      "path": "client/src/assets/react.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c87de9bb3358469122cc991d5cf578927246184",
+      "size": 4126,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/6c87de9bb3358469122cc991d5cf578927246184"
+    },
+    {
+      "path": "client/src/assets/vite.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5101b674df391399da71c767aa5c976426c9dc7a",
+      "size": 8709,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/5101b674df391399da71c767aa5c976426c9dc7a"
+    },
+    {
+      "path": "client/src/components",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d5ad3dfb0cb06cd6e577175e8884103dfb0cff1e",
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/trees/d5ad3dfb0cb06cd6e577175e8884103dfb0cff1e"
+    },
+    {
+      "path": "client/src/components/Navbar.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "beb5c04d52043b4bad0b22b3442f2abf0984b485",
+      "size": 1756,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/beb5c04d52043b4bad0b22b3442f2abf0984b485"
+    },
+    {
+      "path": "client/src/components/ProtectedRoute.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "812101917c8a0a075b58fcf65d78c7afe1585036",
+      "size": 337,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/812101917c8a0a075b58fcf65d78c7afe1585036"
+    },
+    {
+      "path": "client/src/components/UploadWizard.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b6119d6483307c964b2bc7cbde03e6e9ebea52d",
+      "size": 16503,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/1b6119d6483307c964b2bc7cbde03e6e9ebea52d"
+    },
+    {
+      "path": "client/src/index.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "468fef25241151212b64cb77b74155618b78e652",
+      "size": 1065,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/468fef25241151212b64cb77b74155618b78e652"
+    },
+    {
+      "path": "client/src/main.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9a1a6deac8775b5598874b2bc3c7971d82cf211",
+      "size": 229,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/b9a1a6deac8775b5598874b2bc3c7971d82cf211"
+    },
+    {
+      "path": "client/src/pages",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "77c24ea34a771dac1fd577fcfbce066962ee076b",
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/trees/77c24ea34a771dac1fd577fcfbce066962ee076b"
+    },
+    {
+      "path": "client/src/pages/Dashboard.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4682de668456409755fcdc31622ddbb62dfa8696",
+      "size": 15233,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/4682de668456409755fcdc31622ddbb62dfa8696"
+    },
+    {
+      "path": "client/src/pages/LectureDetail.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb34c522cfd18c069617fda32bd5e7928fca1e86",
+      "size": 25661,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/cb34c522cfd18c069617fda32bd5e7928fca1e86"
+    },
+    {
+      "path": "client/src/pages/Login.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "380306f553553ac058882b3c1dfbc403a754b3c3",
+      "size": 4157,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/380306f553553ac058882b3c1dfbc403a754b3c3"
+    },
+    {
+      "path": "client/src/pages/Register.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60fed5cb6fe94e753380f984edceee5358ac8115",
+      "size": 5030,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/60fed5cb6fe94e753380f984edceee5358ac8115"
+    },
+    {
+      "path": "client/tailwind.config.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d3591979a3f87a59a4647bbf32c0eb422cee56f",
+      "size": 1102,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/6d3591979a3f87a59a4647bbf32c0eb422cee56f"
+    },
+    {
+      "path": "client/vite.config.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b0f57b91aeb45c54467e29f983a0893dc83c4d9",
+      "size": 161,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/8b0f57b91aeb45c54467e29f983a0893dc83c4d9"
+    },
+    {
+      "path": "ocr",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b196dadebfb8d09eb391ba895b6dc3e07446c718",
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/trees/b196dadebfb8d09eb391ba895b6dc3e07446c718"
+    },
+    {
+      "path": "ocr/paddle_ocr_engine.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e190d7c5be6bea296ea448cc99a29ccbc5fd556",
+      "size": 3907,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/3e190d7c5be6bea296ea448cc99a29ccbc5fd556"
+    },
+    {
+      "path": "server",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "73e796ce52c9f5491ec636f2071368cce9400367",
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/trees/73e796ce52c9f5491ec636f2071368cce9400367"
+    },
+    {
+      "path": "server/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2eea525d885d5148108f6f3a9a8613863f783d36",
+      "size": 4,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/2eea525d885d5148108f6f3a9a8613863f783d36"
+    },
+    {
+      "path": "server/config.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b6192011677c847ae3a9b0bd6c0e2f292549d62",
+      "size": 1399,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/9b6192011677c847ae3a9b0bd6c0e2f292549d62"
+    },
+    {
+      "path": "server/database.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8c8ec26abfb793cd00edb1564bf2257b58782a9",
+      "size": 12332,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/f8c8ec26abfb793cd00edb1564bf2257b58782a9"
+    },
+    {
+      "path": "server/main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "637aa322747bb974010aafc76e67d7f5625b4079",
+      "size": 1672,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/637aa322747bb974010aafc76e67d7f5625b4079"
+    },
+    {
+      "path": "server/requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79df0c8e11a9c91bd6a1f68d2d74889751c7d8b8",
+      "size": 216,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/79df0c8e11a9c91bd6a1f68d2d74889751c7d8b8"
+    },
+    {
+      "path": "server/routes",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6cd9709d9ca6207a9faf56e7fa9ade2bfe4cde7c",
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/trees/6cd9709d9ca6207a9faf56e7fa9ade2bfe4cde7c"
+    },
+    {
+      "path": "server/routes/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d4200fe3e818cd14fe7e8e0f513fb1b2fc14a95",
+      "size": 41,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/0d4200fe3e818cd14fe7e8e0f513fb1b2fc14a95"
+    },
+    {
+      "path": "server/routes/auth.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7c300fb9fafc3e0e88da908bff4ccfab6d74aad",
+      "size": 5983,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/f7c300fb9fafc3e0e88da908bff4ccfab6d74aad"
+    },
+    {
+      "path": "server/routes/lectures.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7d1ebdee9520804c90757fe010d58b6fba7a9a5",
+      "size": 6066,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/b7d1ebdee9520804c90757fe010d58b6fba7a9a5"
+    },
+    {
+      "path": "server/routes/process.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7257bf859b8cee1570fce5bb874449f3d87a1714",
+      "size": 12844,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/7257bf859b8cee1570fce5bb874449f3d87a1714"
+    },
+    {
+      "path": "utils",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0913bcbb9d8bd5017e133d3732fcb20ebc267ac3",
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/trees/0913bcbb9d8bd5017e133d3732fcb20ebc267ac3"
+    },
+    {
+      "path": "utils/exporter.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e944379412615266c40d39faa322bc9f9257f5e",
+      "size": 8863,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/1e944379412615266c40d39faa322bc9f9257f5e"
+    },
+    {
+      "path": "utils/image_enhancer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5c115633364ae4b0a9974a440ff0e33c372ab01",
+      "size": 3070,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/e5c115633364ae4b0a9974a440ff0e33c372ab01"
+    },
+    {
+      "path": "utils/lecture_reconstructor.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8013de12c27779b329914d2b40cbd47b008c5c5f",
+      "size": 2754,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/8013de12c27779b329914d2b40cbd47b008c5c5f"
+    },
+    {
+      "path": "utils/topic_detector.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b150401f0d82cbf1f57e53f5816904daf6b5e9eb",
+      "size": 3326,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/b150401f0d82cbf1f57e53f5816904daf6b5e9eb"
+    },
+    {
+      "path": "vision",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "069b7813353cc03279e0ca245da6dcad5cfb757b",
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/trees/069b7813353cc03279e0ca245da6dcad5cfb757b"
+    },
+    {
+      "path": "vision/diagram_detector.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a9c04af2f1ebffbbab9dac23e25f53fddca546e",
+      "size": 3026,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/1a9c04af2f1ebffbbab9dac23e25f53fddca546e"
+    },
+    {
+      "path": "vision/perspective_corrector.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d835c55bb3705c698feab6b252e4c7bae9e58f4",
+      "size": 2801,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/3d835c55bb3705c698feab6b252e4c7bae9e58f4"
+    },
+    {
+      "path": "vision/whiteboard_detector.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6b49179ebe2eaafd40a4138cbdaa85a6bf86e8a",
+      "size": 5267,
+      "url": "https://api.github.com/repos/sameerakmal/AIClassroomAssistant/git/blobs/f6b49179ebe2eaafd40a4138cbdaa85a6bf86e8a"
+    }
+  ],
+  "truncated": false
+}

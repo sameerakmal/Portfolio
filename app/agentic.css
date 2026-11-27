@@ -1,0 +1,380 @@
+/* Agentic features inherit the journal's ink, paper, typography and motion. */
+.project-illustration img {
+  object-position: center;
+}
+.workshop-grid .project-illustration {
+  margin-bottom: 24px;
+  flex-shrink: 0;
+}
+.lead-project .project-illustration {
+  height: 100%;
+  min-height: 300px;
+}
+.lead-project {
+  grid-column: 1 / -1;
+}
+.lead-project .retro-window {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.lead-project .window-bar {
+  grid-column: 1 / -1;
+}
+.lead-project .project-schematic {
+  height: 100%;
+  min-height: 300px;
+}
+.project-actions.autotube-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 12px;
+}
+.project-actions.autotube-actions .button {
+  width: auto;
+  min-height: 42px;
+  font-size: 13px;
+  white-space: normal;
+}
+.autotube-actions .button,
+.channel-button {
+  background: var(--paper);
+  color: var(--ink);
+}
+.autotube-actions .button:hover,
+.channel-button:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.ai-skill-group {
+  grid-column: 1 / -1;
+}
+.ai-skill-group .skill-title {
+  flex-wrap: wrap;
+}
+.ai-skill-group .skill-title > svg:first-child {
+  background: transparent;
+  color: var(--ink);
+}
+.ai-skill-group .skill-title h3 {
+  font-size: clamp(22px, 3vw, 32px);
+}
+.agent-network {
+  width: 160px;
+  height: 54px;
+  margin-left: auto;
+  flex-shrink: 0;
+  background: transparent !important;
+  color: var(--ink) !important;
+}
+.ai-skills-note {
+  max-width: 85ch;
+  margin-top: 20px;
+  font: 16px/1.7 var(--serif);
+}
+.ai-skill-categories {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 28px;
+}
+.ai-skill-category {
+  border-top: 2px solid;
+  padding-top: 16px;
+  min-width: 0;
+}
+.ai-skill-category h4 {
+  font-size: 18px;
+}
+.ai-skill-category .skill-status {
+  margin: 16px 0 8px;
+  font: bold 12px/1.6 var(--mono);
+  letter-spacing: 0.025em;
+}
+.ai-skill-category ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 14px;
+  margin: 0;
+  padding: 0;
+}
+.ai-skill-category li {
+  font-size: 14px;
+  line-height: 1.6;
+}
+.ai-skill-category li::before {
+  content: "· ";
+}
+.exploring-skills {
+  font-style: italic;
+}
+.autotube-architecture {
+  padding: clamp(16px, 3vw, 28px);
+}
+.autotube-architecture .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  line-height: 1.7;
+}
+.autotube-stages {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px 18px;
+  padding: 0;
+  margin: 24px 0;
+}
+.case-body .autotube-stages li {
+  margin: 0;
+  position: relative;
+}
+.autotube-stages button {
+  border: 2px solid;
+  width: 100%;
+  height: 100%;
+  padding: 14px 10px;
+  background: var(--paper);
+  color: var(--ink);
+  font: bold 14px/1.5 var(--mono);
+}
+.autotube-stages button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+.autotube-stages li::after {
+  content: "";
+  position: absolute;
+  left: 30%;
+  right: 30%;
+  bottom: -13px;
+  height: 2px;
+  background: repeating-linear-gradient(
+    90deg,
+    currentColor 0 5px,
+    transparent 5px 9px
+  );
+}
+.autotube-feedback,
+.autotube-persistence {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font: 14px/1.7 var(--mono);
+}
+.autotube-feedback svg,
+.autotube-persistence svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+.autotube-stage-detail {
+  border-top: 1px solid;
+  border-bottom: 1px solid;
+  margin: 20px 0;
+  padding: 20px 0;
+  min-height: 175px;
+}
+.case-body .autotube-stage-detail p {
+  margin-bottom: 0;
+}
+.video-demonstrations {
+  max-width: 400px;
+  margin: 28px 0;
+}
+.retro-video {
+  aspect-ratio: 9 / 16;
+  position: relative;
+  background: #111;
+}
+.retro-video iframe {
+  border: 0;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+.video-poster {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: #111;
+  color: #fff;
+  cursor: pointer;
+}
+.video-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1);
+}
+.video-poster > span {
+  position: absolute;
+  left: 5%;
+  right: 5%;
+  bottom: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px;
+  border: 2px solid #fff;
+  background: #111;
+  font: bold 14px var(--mono);
+}
+.video-description {
+  padding: 18px;
+}
+.video-description h3 {
+  margin-bottom: 14px;
+  font-size: 20px;
+}
+.video-description a {
+  display: block;
+  margin-top: 12px;
+  font-size: 14px;
+  text-decoration: underline;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .agent-network path {
+    animation: agent-dash 3s linear infinite;
+  }
+  .autotube-stages li::after {
+    animation: agent-connect 2s linear infinite;
+  }
+  .video-demonstrations .retro-window {
+    transition: transform 0.2s;
+  }
+  .video-demonstrations .retro-window:hover {
+    transform: translateY(-3px);
+  }
+}
+@keyframes agent-dash {
+  to {
+    stroke-dashoffset: -36;
+  }
+}
+@keyframes agent-connect {
+  to {
+    background-position: 18px 0;
+  }
+}
+@media (max-width: 1000px) {
+  .ai-skill-categories {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .lead-project .retro-window {
+    display: flex;
+  }
+  .lead-project .project-schematic {
+    min-height: 220px;
+  }
+  .ai-skill-categories {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .autotube-stages {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .agent-network {
+    width: 110px;
+    margin-left: 0;
+  }
+  .ai-skill-group {
+    padding: 20px;
+  }
+}
+.autotube-schematic .schematic-node {
+  min-width: 0;
+  flex: 0 1 90px;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.autotube-schematic .schematic-core {
+  flex-shrink: 0;
+}
+.autotube-schematic .schematic-canvas {
+  width: 90%;
+}
+.autotube-architecture {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 20px;
+}
+.autotube-architecture > .eyebrow,
+.autotube-feedback,
+.autotube-persistence,
+.autotube-architecture > .fine-print {
+  grid-column: 1 / -1;
+}
+.autotube-stages {
+  grid-column: 1;
+  grid-row: 2;
+  grid-template-columns: 1fr;
+  margin: 0;
+  gap: 20px;
+}
+.autotube-stages li::after {
+  left: calc(50% - 1px);
+  right: auto;
+  width: 2px;
+  height: 20px;
+  bottom: -20px;
+  background: repeating-linear-gradient(
+    180deg,
+    currentColor 0 5px,
+    transparent 5px 9px
+  );
+}
+.autotube-stages li:last-child::after {
+  display: none;
+}
+.autotube-stage-detail {
+  grid-column: 2;
+  grid-row: 2;
+  margin: 0;
+  min-height: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .autotube-stages li::after {
+    animation-name: agent-flow;
+  }
+}
+@keyframes agent-flow {
+  to {
+    background-position: 0 18px;
+  }
+}
+@media (max-width: 700px) {
+  .autotube-architecture {
+    grid-template-columns: 1fr;
+  }
+  .autotube-stage-detail {
+    grid-column: 1;
+    grid-row: 3;
+  }
+  .autotube-schematic .schematic-core {
+    padding: 10px;
+  }
+  .autotube-schematic .schematic-core svg {
+    width: 32px;
+  }
+}
+
+.autotube-schematic.large .schematic-node {
+  flex: 0 0 auto;
+  padding: 20px;
+  min-width: 130px;
+  overflow-wrap: normal;
+}
+@media (max-width: 700px) {
+  .autotube-schematic.large .schematic-node {
+    min-width: 0;
+    flex: 0 1 90px;
+    padding: 10px;
+  }
+}

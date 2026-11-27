@@ -1,0 +1,32 @@
+[
+  {
+    "name": "roomiematch",
+    "url": "https://roomeematch.vercel.app/",
+    "status": 200,
+    "title": "RoomieMatch — Find your kind of home"
+  },
+  {
+    "name": "darukaa-earth",
+    "url": "https://darukaa-earth-sameerakmal.vercel.app/",
+    "status": 200,
+    "title": "Darukaa.Earth — Geospatial Intelligence & Climate Analytics"
+  },
+  {
+    "name": "interviewiq",
+    "url": "https://interview-iq-ashy.vercel.app/",
+    "status": 200,
+    "title": "InterviewIQ — AI-Powered Interview Simulation & Career Intelligence"
+  },
+  {
+    "name": "meddeutsch",
+    "url": "https://med-deutsch-sameerakmal.vercel.app/",
+    "status": 200,
+    "title": "MedDeutsch — Medical German Practice"
+  },
+  {
+    "name": "decisionlab",
+    "url": "https://decision-lab-ruddy.vercel.app/",
+    "status": 200,
+    "title": "decision-lab"
+  }
+]
