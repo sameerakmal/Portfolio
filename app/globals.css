@@ -481,24 +481,19 @@ svg {
   margin-top: 8px;
 }
 .page-turn {
-  height: 130px;
+  height: 54px;
   position: relative;
   margin-top: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 48px;
   isolation: isolate;
 }
 .page-turn > span {
-  position: absolute;
-  right: 65px;
-  top: 2px;
+  position: relative;
   font: 10px var(--mono);
   color: #666;
-}
-.page-turn svg {
-  position: absolute;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  overflow: visible;
 }
 .newspaper-section {
   padding-top: 48px;
@@ -1955,16 +1950,12 @@ svg {
     font-size: 12px;
   }
   .page-turn {
-    height: 65px;
-    border-bottom: 1px solid;
+    height: 48px;
+    justify-content: center;
+    padding: 0 20px;
     margin-top: 25px;
   }
-  .page-turn svg {
-    display: none;
-  }
   .page-turn > span {
-    right: 25px;
-    top: 22px;
     font-size: 9px;
   }
   .newspaper-section {
@@ -2714,15 +2705,8 @@ svg {
     animation: none !important;
     transition: none !important;
   }
-  .page-turn svg {
-    display: none;
-  }
   .page-turn {
-    height: 65px;
-    border-bottom: 1px solid;
-  }
-  .page-turn > span {
-    top: 20px;
+    height: 48px;
   }
   .project-card:hover .project-screenshot img {
     transform: none;

@@ -57,8 +57,8 @@ body {
 .front-teasers a { font-size: 23px; font-weight: 800; }
 .front-teasers p { font-size: 14px; }
 .page-turn { background-image: var(--screentone); background-size: 5px 5px; border-top: 3px solid; border-bottom: 3px solid; margin-top: 25px; }
-.page-turn > span { z-index: 1; background: var(--ink); color: #fff; padding: 8px 13px; top: 12px; right: 48px; transform: rotate(-2deg); font-weight: 700; }
-.page-turn svg { opacity: .92; }
+.page-turn::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px solid var(--ink); opacity: 0.3; }
+.page-turn > span { z-index: 1; background: var(--ink); color: #fff; padding: 6px 13px; transform: rotate(-2deg); font-weight: 700; box-shadow: 3px 3px 0 var(--yellow); }
 .newspaper-section { padding-top: 50px; padding-bottom: 48px; }
 .newspaper-section + .newspaper-section { border-top: 3px solid; }
 .section-heading { border-bottom: 4px solid; padding-bottom: 24px; }
@@ -198,8 +198,8 @@ body {
   .front-teasers { gap: 15px; margin-top: 25px; }
   .front-teasers > div, .front-teasers > div:first-child, .front-teasers > div:last-child { padding: 18px; border: 2px solid; border-bottom-width: 5px; }
   .front-teasers a { font-size: 24px; }
-  .page-turn { height: 75px; }
-  .page-turn > span { right: 20px; left: 20px; top: 15px; text-align: center; font-size: 10px; }
+  .page-turn { height: 50px; justify-content: center; padding: 0 20px; }
+  .page-turn > span { text-align: center; font-size: 10px; }
   .newspaper-section { padding-top: 34px; padding-bottom: 35px; }
   .section-heading h2, .contact-section h2 { font-size: 36px; }
   .section-heading .eyebrow { font-size: 10px; }

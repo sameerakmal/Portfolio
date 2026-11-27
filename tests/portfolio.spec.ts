@@ -151,42 +151,24 @@ test("all case studies load directly and return to projects", async ({
     .click();
   await expect(page).toHaveURL(/#projects/);
 });
-test("reduced motion leaves all content visible and disables curls", async ({
+test("reduced motion leaves all content visible", async ({
   page,
 }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto("/");
   await expect(page.locator("section[id]")).toHaveCount(8);
-  await expect(page.locator(".page-turn svg").first()).toBeHidden();
+  await expect(page.locator(".page-turn").first()).toBeVisible();
   await page.locator("#contact").scrollIntoViewIfNeeded();
   await expect(
     page.getByRole("link", { name: "Write a letter" }),
   ).toBeVisible();
 });
-test("paper curve reverses with scroll and handles direct navigation", async ({
+test("section dividers render and direct navigation works", async ({
   page,
 }) => {
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto("/");
-  const boundary = page.locator(".page-turn").first();
-  const y = await boundary.evaluate(
-    (el) => el.getBoundingClientRect().top + scrollY,
-  );
-  await page.evaluate((y) => scrollTo(0, y - 800), y);
-  await page.waitForTimeout(100);
-  const first = await boundary.locator(".curl-strip").nth(15).getAttribute("d");
-  await page.evaluate((y) => scrollTo(0, y - 500), y);
-  await page.waitForTimeout(100);
-  const second = await boundary
-    .locator(".curl-strip")
-    .nth(15)
-    .getAttribute("d");
-  expect(second).not.toBe(first);
-  await page.evaluate((y) => scrollTo(0, y - 800), y);
-  await page.waitForTimeout(100);
-  expect(await boundary.locator(".curl-strip").nth(15).getAttribute("d")).toBe(
-    first,
-  );
+  await expect(page.locator(".page-turn").first()).toBeVisible();
   await page.goto("/#skills");
   await expect(
     page.getByRole("heading", { name: "Inside the toolbox." }),

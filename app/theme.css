@@ -102,7 +102,6 @@
 [data-theme="dark"] .contact-section { background: #191a1f; }
 [data-theme="dark"] .contact-mascot { background: #23242b; }
 [data-theme="dark"] .footer { background: #101114; }
-[data-theme="dark"] .page-turn svg { opacity: .2; }
 [data-theme="dark"] .command-dialog input { color: #f2f2f4; }
 [data-theme="dark"] .command-results a:hover,
 [data-theme="dark"] .command-results a:focus { background: #101114; }
