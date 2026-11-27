@@ -19,63 +19,35 @@ export const sections = [
   ["contact", "Contact"],
 ] as const;
 export type SkillCategory = { title: string; items: string[] };
-export const aiSkills: {
-  title: string;
-  handsOn: string[];
-  exploring: string[];
-}[] = [
+export const aiSkills: SkillCategory[] = [
   {
     title: "Frameworks & Protocols",
-    handsOn: ["LangGraph"],
-    exploring: ["LangChain", "Model Context Protocol (MCP)"],
+    items: [
+      "LangGraph",
+      "LangChain",
+      "Model Context Protocol (MCP)",
+      "LiveKit Agents",
+    ],
   },
   {
-    title: "Agentic AI",
-    handsOn: [
+    title: "Agentic & LLM Systems",
+    items: [
       "Multi-Agent Systems",
       "Tool Calling",
-      "Human-in-the-Loop (HITL)",
-      "State Persistence & Recovery",
-    ],
-    exploring: ["Agent Planning & Memory"],
-  },
-  {
-    title: "Generative AI & LLMs",
-    handsOn: [
-      "Large Language Models (LLMs)",
-      "Prompt Engineering",
       "Structured Outputs",
-      "Vision-Language Models",
-    ],
-    exploring: ["Context Engineering"],
-  },
-  {
-    title: "Retrieval-Augmented Generation",
-    handsOn: [],
-    exploring: [
-      "Retrieval-Augmented Generation (RAG)",
-      "Embeddings & Vector Search",
+      "Human-in-the-Loop (HITL)",
+      "RAG & Vector Search",
     ],
   },
   {
-    title: "AI Reliability & Operations",
-    handsOn: [
-      "LLM & Agent Evaluation",
-      "Guardrails & Output Validation",
-      "Retries & Rate-Limit Handling",
-    ],
-    exploring: [],
-  },
-  {
-    title: "AI Integrations",
-    handsOn: [
+    title: "Reliability & APIs",
+    items: [
+      "LLM Evaluation & Guardrails",
       "Google Gemini API",
       "Groq API",
       "OpenRouter",
-      "LiveKit Agents",
       "Speech-to-Text / TTS",
     ],
-    exploring: [],
   },
 ];
 export const skills: SkillCategory[] = [

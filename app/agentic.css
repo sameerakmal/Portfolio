@@ -67,11 +67,6 @@
   background: transparent !important;
   color: var(--ink) !important;
 }
-.ai-skills-note {
-  max-width: 85ch;
-  margin-top: 20px;
-  font: 16px/1.7 var(--serif);
-}
 .ai-skill-categories {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -86,17 +81,12 @@
 .ai-skill-category h4 {
   font-size: 18px;
 }
-.ai-skill-category .skill-status {
-  margin: 16px 0 8px;
-  font: bold 12px/1.6 var(--mono);
-  letter-spacing: 0.025em;
-}
 .ai-skill-category ul {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
   gap: 7px 14px;
-  margin: 0;
+  margin: 12px 0 0;
   padding: 0;
 }
 .ai-skill-category li {
@@ -105,9 +95,6 @@
 }
 .ai-skill-category li::before {
   content: "· ";
-}
-.exploring-skills {
-  font-style: italic;
 }
 .autotube-architecture {
   padding: clamp(16px, 3vw, 28px);

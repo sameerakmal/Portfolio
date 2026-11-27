@@ -69,10 +69,10 @@ test("archives stay removed and agentic skills replace the project block", async
     "LangGraph",
     "LangChain",
     "Model Context Protocol (MCP)",
-    "Retrieval-Augmented Generation (RAG)",
+    "RAG & Vector Search",
   ])
     await expect(group.getByText(skill, { exact: true })).toBeVisible();
-  await expect(group).toContainText("EXPLORING / LEARNING");
+  await expect(group).not.toContainText("EXPLORING / LEARNING");
   await expect(page.locator(".skill-group").nth(1)).toContainText(
     "Programming Languages",
   );

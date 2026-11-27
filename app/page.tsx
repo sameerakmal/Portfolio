@@ -300,8 +300,7 @@ export default function Home() {
         title="Inside the toolbox."
       >
         <p className="section-description">
-          Agentic AI, generative AI and full-stack development, grounded in
-          projects and continued learning.
+          Agentic AI, generative AI, and full-stack development.
         </p>
         <div className="skills-grid">
           <div className="skill-group ai-skill-group">
@@ -310,35 +309,15 @@ export default function Home() {
               <h3>Agentic AI & Generative AI</h3>
               <AgentNetwork />
             </div>
-            <p className="ai-skills-note">
-              Project experience in AutoTube, RoxStar AI and AI Classroom
-              Assistant. “Exploring” marks study interests; project experience
-              does not imply expert-level proficiency.
-            </p>
             <div className="ai-skill-categories">
               {aiSkills.map((category) => (
                 <div className="ai-skill-category" key={category.title}>
                   <h4>{category.title}</h4>
-                  {category.handsOn.length > 0 && (
-                    <>
-                      <p className="skill-status">PROJECT EXPERIENCE</p>
-                      <ul>
-                        {category.handsOn.map((item) => (
-                          <li key={item}>{item}</li>
-                        ))}
-                      </ul>
-                    </>
-                  )}
-                  {category.exploring.length > 0 && (
-                    <>
-                      <p className="skill-status">EXPLORING / LEARNING</p>
-                      <ul className="exploring-skills">
-                        {category.exploring.map((item) => (
-                          <li key={item}>{item}</li>
-                        ))}
-                      </ul>
-                    </>
-                  )}
+                  <ul>
+                    {category.items.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
                 </div>
               ))}
             </div>
@@ -357,11 +336,6 @@ export default function Home() {
             </div>
           ))}
         </div>
-        <p className="fine-print">
-          LangGraph, validation, evaluations and recovery are implemented in
-          AutoTube; multi-agent voice coordination is implemented in RoxStar AI.
-          LangChain, MCP and RAG remain learning interests.
-        </p>
       </NewspaperPage>
       <NewspaperPage
         id="education"
