@@ -1,4 +1,4 @@
-# sameer.exe — The Developer’s Journal
+# sameer.exe: The Developer’s Journal
 
 A monochrome editorial portfolio for Syed Sameer Akmal, built from the supplied PRD and visual reference. Next.js App Router, React, TypeScript, Tailwind CSS, GSAP/ScrollTrigger, Motion, Lucide, and a self-hosted React Bits Decrypted Text component. No backend or API keys are needed.
 

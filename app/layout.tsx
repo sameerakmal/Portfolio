@@ -43,19 +43,25 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
 export const metadata: Metadata = {
   ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
   title: {
-    default: "sameer.exe — The Developer’s Manga",
-    template: "%s | sameer.exe",
+    default: "Syed Sameer Akmal | The Developer’s Manga",
+    template: "%s | Syed Sameer Akmal",
   },
   description:
     "The portfolio of Syed Sameer Akmal. Agentic AI, generative AI, full-stack development and intelligent software systems. A manga-inspired developer portfolio, edition 2026.",
   openGraph: {
-    title: "sameer.exe — The Developer’s Manga",
+    title: "Syed Sameer Akmal | The Developer’s Manga",
     description:
       "Agentic AI, generative AI and full-stack engineering. Explore Syed Sameer Akmal’s projects and autonomous workflows.",
     images: ["/social-preview.png"],
     type: "website",
   },
-  twitter: { card: "summary_large_image", images: ["/social-preview.png"] },
+  twitter: {
+    card: "summary_large_image",
+    title: "Syed Sameer Akmal | The Developer’s Manga",
+    description:
+      "Agentic AI, generative AI and full-stack engineering. Explore Syed Sameer Akmal’s projects and autonomous workflows.",
+    images: ["/social-preview.png"],
+  },
   robots: { index: true, follow: true },
   ...(siteUrl ? { alternates: { canonical: siteUrl } } : {}),
 };

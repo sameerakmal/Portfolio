@@ -175,10 +175,13 @@ test("section dividers render and direct navigation works", async ({
   ).toBeVisible();
 });
 
-test("AutoTube is featured first with repository, channel and latest 3 EpochByte videos", async ({
+test("AutoTube is featured first without homepage video previews and loads 3 EpochByte videos in case study", async ({
   page,
 }) => {
   await page.goto("/");
+  await expect(page).not.toHaveTitle(/\.exe/i);
+  await expect(page.locator("body")).not.toContainText(/\.exe\b/i);
+
   const card = page.locator(".project-card").first();
   await expect(
     card.getByRole("heading", { name: "AutoTube AI", exact: true }),
@@ -189,17 +192,13 @@ test("AutoTube is featured first with repository, channel and latest 3 EpochByte
   await expect(
     card.getByRole("link", { name: /YouTube Channel/ }),
   ).toHaveAttribute("href", "https://www.youtube.com/@EpochByte-c8l");
-
-  const homeVideos = card.locator(".lead-video-card");
-  await expect(homeVideos).toHaveCount(3);
-  await expect(
-    card.getByRole("link", { name: "View All Videos" }),
-  ).toHaveAttribute("href", "https://www.youtube.com/@EpochByte-c8l");
-  await expect(homeVideos.first().locator("time")).toBeVisible();
-  await expect(homeVideos.first().locator("img")).toBeVisible();
+  await expect(card.locator(".video-poster")).toHaveCount(0);
+  await expect(card.locator(".video-watch-link")).toHaveCount(0);
 
   await card.getByRole("link", { name: "View Project" }).click();
   await expect(page).toHaveURL(/projects\/autotube-ai/);
+  await expect(page).not.toHaveTitle(/\.exe/i);
+  await expect(page.locator("body")).not.toContainText(/\.exe\b/i);
   await expect(
     page.getByRole("link", { name: /YouTube Channel · EpochByte/ }),
   ).toBeVisible();

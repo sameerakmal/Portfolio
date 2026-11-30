@@ -22,13 +22,11 @@ function VideoCardBody({
   channelName,
   isLoaded,
   onLoadEmbed,
-  headingTag,
 }: {
   video: EpochByteVideo;
   channelName: string;
   isLoaded: boolean;
   onLoadEmbed: (youtubeId: string) => void;
-  headingTag: "h3" | "p";
 }) {
   const [failedThumb, setFailedThumb] = useState(false);
   const formattedDate = formatVideoPublishedDate(video.publishedAt);
@@ -78,11 +76,7 @@ function VideoCardBody({
             <Calendar size={13} aria-hidden="true" /> {formattedDate}
           </time>
         )}
-        {headingTag === "h3" ? (
-          <h3>{video.title}</h3>
-        ) : (
-          <p className="video-card-title">{video.title}</p>
-        )}
+        <h3>{video.title}</h3>
         <a
           href={video.watchUrl}
           target="_blank"
@@ -101,13 +95,11 @@ export default function VideoDemonstrations({
   initialVideos,
   fetchedAt,
   source = "rss",
-  variant = "full",
 }: {
   channel: NonNullable<Project["channel"]>;
   initialVideos: EpochByteVideo[];
   fetchedAt?: string;
   source?: EpochByteFeedResult["source"];
-  variant?: "full" | "compact";
 }) {
   const [refreshedVideos, setRefreshedVideos] = useState<EpochByteVideo[] | null>(
     null,
@@ -147,51 +139,6 @@ export default function VideoDemonstrations({
     );
   };
 
-  if (variant === "compact") {
-    return (
-      <div
-        className="lead-project-videos"
-        aria-label="Latest EpochByte YouTube uploads"
-      >
-        <div className="lead-videos-header">
-          <div>
-            <span className="eyebrow">EPOCHBYTE · LATEST UPLOADS</span>
-            <p className="lead-videos-subtitle">
-              Automatically synced from the {channel.name} YouTube channel.
-            </p>
-          </div>
-          <a
-            className="button button-small channel-button"
-            href={channel.url}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Youtube size={16} aria-hidden="true" /> View All Videos
-          </a>
-        </div>
-        {videos.length > 0 ? (
-          <div className="lead-videos-grid">
-            {videos.map((video) => (
-              <article className="lead-video-card" key={video.youtubeId}>
-                <VideoCardBody
-                  video={video}
-                  channelName={channel.name}
-                  isLoaded={loaded.includes(video.youtubeId)}
-                  onLoadEmbed={handleLoadEmbed}
-                  headingTag="p"
-                />
-              </article>
-            ))}
-          </div>
-        ) : (
-          <p className="lead-videos-subtitle">
-            No public uploads are currently available. Visit the channel to check for updates.
-          </p>
-        )}
-      </div>
-    );
-  }
-
   return (
     <section
       className="autotube-action"
@@ -221,7 +168,6 @@ export default function VideoDemonstrations({
                 channelName={channel.name}
                 isLoaded={loaded.includes(video.youtubeId)}
                 onLoadEmbed={handleLoadEmbed}
-                headingTag="h3"
               />
             </RetroWindow>
           ))}

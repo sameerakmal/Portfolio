@@ -39,9 +39,9 @@ export default function Navigation() {
   return (
     <header className="topbar">
       <div className="menu-inner">
-        <Link href="/#home" className="nav-brand" aria-label="sameer.exe home">
+        <Link href="/#home" className="nav-brand" aria-label="sameer home">
           <Monitor size={21} />
-          <span>sameer.exe</span>
+          <span>sameer</span>
         </Link>
         <nav
           aria-label="Main navigation"

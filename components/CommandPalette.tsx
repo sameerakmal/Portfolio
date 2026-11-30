@@ -43,7 +43,7 @@ export default function CommandPalette() {
       }}
     >
       <div className="window-bar">
-        <span>find_in_journal.exe</span>
+        <span>find_in_journal</span>
         <button
           onClick={() => dialog.current?.close()}
           aria-label="Close search"

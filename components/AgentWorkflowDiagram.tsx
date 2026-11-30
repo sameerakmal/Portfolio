@@ -67,7 +67,7 @@ export default function AgentWorkflowDiagram() {
   const [selected, setSelected] = useState(0);
   const node = nodes[selected];
   return (
-    <RetroWindow title="agent_workflow.exe — interactive explainer">
+    <RetroWindow title="agent_workflow / interactive explainer">
       <div className="workflow">
         <div className="workflow-nodes">
           {nodes.map((n, i) => (

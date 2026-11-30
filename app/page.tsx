@@ -21,12 +21,8 @@ import DecryptedText from "@/components/DecryptedText";
 import PageTurnTransition from "@/components/PageTurnTransition";
 import { personal, skills, aiSkills } from "@/data/personal";
 import { projects } from "@/data/projects";
-import { getEpochByteVideos } from "@/lib/youtube";
 
-export const revalidate = 3600;
-
-export default async function Home() {
-  const epochByteFeed = await getEpochByteVideos();
+export default function Home() {
   return (
     <main id="main" className="journal">
       <section id="home" className="front-page" aria-labelledby="hero-heading">
@@ -150,7 +146,7 @@ export default async function Home() {
           <div className="about-copy">
             <p className="drop-cap">
               I’m Sameer, a builder who likes to follow an idea all the way
-              through—from a first sketch to a working interface, an API, and
+              through, from a first sketch to a working interface, an API, and
               the systems behind it.
             </p>
             <p>
@@ -222,12 +218,7 @@ export default async function Home() {
           {projects
             .filter((p) => p.featured)
             .map((p, i) => (
-              <ProjectCard
-                project={p}
-                key={p.id}
-                lead={i === 0}
-                videoFeed={p.id === "autotube" ? epochByteFeed : undefined}
-              />
+              <ProjectCard project={p} key={p.id} lead={i === 0} />
             ))}
         </div>
       </NewspaperPage>
@@ -355,7 +346,7 @@ export default async function Home() {
       >
         <div className="education-grid">
           <div className="education-main">
-            <span className="education-date">2023 — PRESENT</span>
+            <span className="education-date">2023 to PRESENT</span>
             <h3>
               Indian Institute of Technology,
               <br />
@@ -439,7 +430,7 @@ export default async function Home() {
       <footer className="footer">
         <div>
           <Link href="/#home" className="footer-wordmark">
-            sameer.exe
+            sameer
           </Link>
           <p>Drawn in ink. Built in code.</p>
         </div>

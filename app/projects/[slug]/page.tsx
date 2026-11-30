@@ -103,7 +103,7 @@ export default async function ProjectPage({
           )}
         </div>
       </header>
-      <RetroWindow title={`${project.slug}.exe — project overview`}>
+      <RetroWindow title={`${project.slug} / project overview`}>
         <ProjectVisual project={project} large />
       </RetroWindow>
       <div className="case-body">
@@ -188,7 +188,7 @@ export default async function ProjectPage({
       </div>
       <footer className="footer">
         <Link href="/" className="footer-wordmark">
-          sameer.exe
+          sameer
         </Link>
         <span>THE DEVELOPER’S JOURNAL · 2026</span>
       </footer>

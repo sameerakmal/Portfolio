@@ -1,23 +1,19 @@
 import Link from "next/link";
 import { Github, ExternalLink, Youtube } from "lucide-react";
 import type { Project } from "@/data/projects";
-import type { EpochByteFeedResult } from "@/lib/youtube";
 import RetroWindow from "./RetroWindow";
 import ProjectVisual from "./ProjectVisual";
-import VideoDemonstrations from "./VideoDemonstrations";
 
 export default function ProjectCard({
   project,
   lead = false,
-  videoFeed,
 }: {
   project: Project;
   lead?: boolean;
-  videoFeed?: EpochByteFeedResult;
 }) {
   return (
     <article className={`project-card ${lead ? "lead-project" : ""}`}>
-      <RetroWindow title={`${project.slug}.exe`}>
+      <RetroWindow title={project.slug}>
         <div>
           <ProjectVisual project={project} />
         </div>
@@ -96,15 +92,6 @@ export default function ProjectCard({
             </div>
           )}
         </div>
-        {project.channel && videoFeed && (
-          <VideoDemonstrations
-            channel={project.channel}
-            initialVideos={videoFeed.videos}
-            fetchedAt={videoFeed.fetchedAt}
-            source={videoFeed.source}
-            variant="compact"
-          />
-        )}
       </RetroWindow>
     </article>
   );

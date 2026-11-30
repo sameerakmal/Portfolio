@@ -11,7 +11,7 @@ export default function AutoTubeArchitecture({
 }) {
   const [selected, setSelected] = useState(0);
   return (
-    <RetroWindow title="autotube.graph — inspect the workflow">
+    <RetroWindow title="autotube.graph / inspect the workflow">
       <div className="autotube-architecture">
         <p className="eyebrow">
           <Network size={18} aria-hidden="true" /> LANGGRAPH / CONDITIONAL
