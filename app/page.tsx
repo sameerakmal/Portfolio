@@ -21,7 +21,12 @@ import DecryptedText from "@/components/DecryptedText";
 import PageTurnTransition from "@/components/PageTurnTransition";
 import { personal, skills, aiSkills } from "@/data/personal";
 import { projects } from "@/data/projects";
-export default function Home() {
+import { getEpochByteVideos } from "@/lib/youtube";
+
+export const revalidate = 3600;
+
+export default async function Home() {
+  const epochByteFeed = await getEpochByteVideos();
   return (
     <main id="main" className="journal">
       <section id="home" className="front-page" aria-labelledby="hero-heading">
@@ -217,7 +222,12 @@ export default function Home() {
           {projects
             .filter((p) => p.featured)
             .map((p, i) => (
-              <ProjectCard project={p} key={p.id} lead={i === 0} />
+              <ProjectCard
+                project={p}
+                key={p.id}
+                lead={i === 0}
+                videoFeed={p.id === "autotube" ? epochByteFeed : undefined}
+              />
             ))}
         </div>
       </NewspaperPage>

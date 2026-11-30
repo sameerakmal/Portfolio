@@ -12,12 +12,6 @@ export type Project = {
   videoUrl?: string;
   screenshot?: string;
   channel?: { name: string; url: string };
-  demonstrations?: {
-    youtubeId: string;
-    title: string;
-    thumbnail: string;
-    sourceUrl: string;
-  }[];
   workflow?: { name: string; responsibility: string }[];
   features: string[];
   challenges: string;
@@ -41,15 +35,6 @@ export const projects: Project[] = [
       name: "EpochByte",
       url: "https://www.youtube.com/@EpochByte-c8l",
     },
-    demonstrations: [
-      {
-        youtubeId: "f6Ww_i5OU10",
-        title: "Why the Moon Changes Shape",
-        thumbnail: "/projects/epochbyte-moon.jpg",
-        sourceUrl:
-          "https://github.com/sameerakmal/AutoTube/blob/main/PROJECT_STATUS.md",
-      },
-    ],
     description:
       "An evidence-to-video agentic workspace. LangGraph coordinates topic research, script critique, visual planning and production, with resumable state and human-controlled YouTube publishing.",
     technologies: [
@@ -132,7 +117,7 @@ export const projects: Project[] = [
     lesson:
       "Reliable agentic engineering needs bounded decisions and durable side-effect records. Research can revise itself; publishing still needs an inspectable artifact, explicit consent and recovery that avoids duplicate uploads.",
     verificationStatus:
-      "Public README, graph source, services, dashboard, dependencies and regression tests reviewed; public EpochByte Short independently checked",
+      "Public README, graph source, services, dashboard, dependencies and regression tests reviewed; EpochByte YouTube feed synced via RSS",
   },
   {
     id: "roomie",

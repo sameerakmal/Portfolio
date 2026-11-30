@@ -5,11 +5,11 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "node scripts/preview.mjs",
+    "start": "next start -H 127.0.0.1 -p 4173",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "test:e2e": "playwright test",
-    "preview": "node scripts/preview.mjs"
+    "preview": "next start -H 127.0.0.1 -p 4173"
   },
   "dependencies": {
     "gsap": "^3.13.0",

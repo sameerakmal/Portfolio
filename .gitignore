@@ -7,3 +7,4 @@ playwright-report/
 .DS_Store
 .env*
 !.env.example
+GITHUB_PROFILE_README.md

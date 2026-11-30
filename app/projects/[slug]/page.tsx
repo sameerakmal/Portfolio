@@ -7,6 +7,10 @@ import ProjectVisual from "@/components/ProjectVisual";
 import RetroWindow from "@/components/RetroWindow";
 import AutoTubeArchitecture from "@/components/AutoTubeArchitecture";
 import VideoDemonstrations from "@/components/VideoDemonstrations";
+import { getEpochByteVideos } from "@/lib/youtube";
+
+export const revalidate = 3600;
+
 export function generateStaticParams() {
   return projects.map((p) => ({ slug: p.slug }));
 }
@@ -32,6 +36,7 @@ export default async function ProjectPage({
   const { slug } = await params;
   const project = projects.find((p) => p.slug === slug);
   if (!project) notFound();
+  const epochByteFeed = project.channel ? await getEpochByteVideos() : null;
   const next = projects[(projects.indexOf(project) + 1) % projects.length];
   return (
     <main id="main" className="journal case-study">
@@ -134,10 +139,12 @@ export default async function ProjectPage({
               </ol>
             )}
           </section>
-          {project.channel && project.demonstrations && (
+          {project.channel && epochByteFeed && (
             <VideoDemonstrations
               channel={project.channel}
-              videos={project.demonstrations}
+              initialVideos={epochByteFeed.videos}
+              fetchedAt={epochByteFeed.fetchedAt}
+              source={epochByteFeed.source}
             />
           )}
           <section>

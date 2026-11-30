@@ -175,18 +175,29 @@ test("section dividers render and direct navigation works", async ({
   ).toBeVisible();
 });
 
-test("AutoTube is featured first with repository and channel actions", async ({
+test("AutoTube is featured first with repository, channel and latest 3 EpochByte videos", async ({
   page,
 }) => {
   await page.goto("/");
   const card = page.locator(".project-card").first();
-  await expect(card.getByRole("heading")).toHaveText("AutoTube AI");
+  await expect(
+    card.getByRole("heading", { name: "AutoTube AI", exact: true }),
+  ).toBeVisible();
   await expect(
     card.getByRole("link", { name: "GitHub Repository" }),
   ).toHaveAttribute("href", "https://github.com/sameerakmal/AutoTube");
   await expect(
     card.getByRole("link", { name: /YouTube Channel/ }),
   ).toHaveAttribute("href", "https://www.youtube.com/@EpochByte-c8l");
+
+  const homeVideos = card.locator(".lead-video-card");
+  await expect(homeVideos).toHaveCount(3);
+  await expect(
+    card.getByRole("link", { name: "View All Videos" }),
+  ).toHaveAttribute("href", "https://www.youtube.com/@EpochByte-c8l");
+  await expect(homeVideos.first().locator("time")).toBeVisible();
+  await expect(homeVideos.first().locator("img")).toBeVisible();
+
   await card.getByRole("link", { name: "View Project" }).click();
   await expect(page).toHaveURL(/projects\/autotube-ai/);
   await expect(
@@ -198,10 +209,35 @@ test("AutoTube is featured first with repository and channel actions", async ({
   await expect(page.locator(".autotube-stage-detail")).toContainText(
     "contradictions back to evidence",
   );
+
+  const videoCards = page.locator(".video-demonstrations .retro-window");
+  await expect(videoCards).toHaveCount(3);
   await expect(page.locator("iframe")).toHaveCount(0);
   await expect(
-    page.getByRole("link", { name: "Watch Short on YouTube" }),
-  ).toHaveAttribute("href", "https://www.youtube.com/shorts/f6Ww_i5OU10");
+    page.locator(".autotube-action").getByRole("link", {
+      name: "View All Videos",
+    }),
+  ).toHaveAttribute("href", "https://www.youtube.com/@EpochByte-c8l");
+
+  const dates = await videoCards
+    .locator("time")
+    .evaluateAll((els) =>
+      els.map((el) => Date.parse(el.getAttribute("datetime") || "")),
+    );
+  expect(dates.length).toBe(3);
+  expect(dates[0]).toBeGreaterThanOrEqual(dates[1]);
+  expect(dates[1]).toBeGreaterThanOrEqual(dates[2]);
+
+  const firstWatchHref = await videoCards
+    .first()
+    .locator(".video-watch-link")
+    .getAttribute("href");
+  expect(firstWatchHref).toMatch(
+    /^https:\/\/www\.youtube\.com\/(shorts|watch\?v=)/,
+  );
+  const firstVideoId = firstWatchHref?.match(/([A-Za-z0-9_-]{11})$/)?.[1];
+  expect(firstVideoId).toBeTruthy();
+
   // Intercept the third party player so this regression does not depend on YouTube availability.
   await page.route("https://www.youtube-nocookie.com/**", (route) =>
     route.fulfill({
@@ -209,16 +245,21 @@ test("AutoTube is featured first with repository and channel actions", async ({
       contentType: "text/html",
     }),
   );
-  await page
-    .getByRole("button", {
-      name: "Load video preview: Why the Moon Changes Shape",
-    })
-    .click();
+  await videoCards.first().locator(".video-poster").click();
+  await expect(page.locator("iframe")).toHaveCount(1);
   await expect(page.locator("iframe")).toHaveAttribute(
     "src",
-    "https://www.youtube-nocookie.com/embed/f6Ww_i5OU10",
+    `https://www.youtube-nocookie.com/embed/${firstVideoId}`,
   );
   await expect(page.locator("iframe")).toHaveAttribute("loading", "lazy");
+
+  const apiResponse = await page.request.get("/api/epochbyte-videos/");
+  expect(apiResponse.status()).toBe(200);
+  expect(apiResponse.headers()["cache-control"]).toContain("s-maxage=3600");
+  const apiJson = await apiResponse.json();
+  expect(Array.isArray(apiJson.videos)).toBe(true);
+  expect(apiJson.videos.length).toBeGreaterThan(0);
+  expect(apiJson.videos.length).toBeLessThanOrEqual(3);
 });
 
 for (const width of [375, 768, 1440])
